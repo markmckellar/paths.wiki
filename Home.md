@@ -1,5 +1,3 @@
-Welcome to the paths wiki!
-
 This project is an experiment in implementing a animated graph of nodes moving between various stages and creating a network of visited locations reflecting the state changes. The current state is just an initial push to git of the code.
 
 A few notes about the current state :
